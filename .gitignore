@@ -45,13 +45,6 @@ next-env.d.ts
 # prisma client is generated on install (see the postinstall script)
 /src/generated/prisma
 
-# editor / assistant tooling — local config, not part of the project
-.claude/
-.agents/
-.windsurf/
-.cursor/
+# editor config
 .vscode/
 .idea/
-CLAUDE.md
-AGENTS.md
-skills-lock.json
